@@ -8,7 +8,7 @@ import 'package:snap_share/core/utilities/exports/wrapper_export.dart';
 import 'package:snap_share/core/utilities/validators/form_validator.dart';
 import 'package:snap_share/features/authentication/common/view_model/auth_vm.dart';
 import 'package:snap_share/features/authentication/login/utilities/login_strings.dart';
-import 'package:snap_share/features/authentication/login/widgets/save_password_checkbox.dart';
+import 'package:snap_share/features/authentication/common/widgets/save_password_checkbox.dart';
 
 import '../../common/widgets/authentication_form.dart';
 
@@ -22,6 +22,7 @@ class LoginForm extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return AuthenticationForm(
+      authBtnName: LoginStrings.kLoginBtnText,
       authVM: authVM,
       formFields: [
         _buildHeadingText(
